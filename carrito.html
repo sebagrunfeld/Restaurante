@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito de Compras</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="carrito-container">
+    <h1>Carrito</h1>
+    <table id="carrito-table">
+      <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Cantidad</th>
+          <th>Precio</th>
+          <th>Eliminar</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Productos cargados dinámicamente -->
+      </tbody>
+    </table>
+    <div class="subtotal">
+      <h2>Subtotal: <span id="subtotal">0</span> Gs.</h2>
+    </div>
+    <div class="carrito-buttons">
+      <button onclick="window.location.href='menu.html'">Volver al Menú Principal</button>
+      <button onclick="window.location.href='pago.html'">Finalizar Compra</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

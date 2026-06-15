@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pago</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="pago-container">
+    <h1>Pagar</h1>
+    <h2>Total: <span id="total-pago">0</span> Gs.</h2>
+    <form>
+      <div class="payment-options">
+        <label>
+          <input type="radio" name="pago" value="Efectivo">
+          <span class="payment-button">Efectivo</span>
+        </label>
+        <label>
+          <input type="radio" name="pago" value="Tarjeta">
+          <span class="payment-button">Tarjeta</span>
+        </label>
+        <label>
+          <input type="checkbox" id="split-bill" onclick="toggleDivision()">
+          <span class="payment-button">Dividir Cuenta</span>
+        </label>
+      </div>
+
+      <div id="division" style="display: none;">
+        <h3>Dividir Cuenta</h3>
+        <button type="button" class="small" onclick="agregarPersona()">Agregar Persona</button>
+        <div id="division-container"></div>
+      </div>
+
+      <button class="nav-button" id="confirmar-seleccion" onclick="procesarPago()">Confirmar Selección</button>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

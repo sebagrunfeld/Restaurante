@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú Principal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="menu-header">
+    <ul>
+      <li onclick="mostrarCategoria('entradas')">Entradas</li>
+      <li onclick="mostrarCategoria('platos')">Platos Principales</li>
+      <li onclick="mostrarCategoria('postres')">Postres</li>
+      <li onclick="mostrarCategoria('bebidas')">Bebidas</li>
+    </ul>
+  </div>
+  <div class="menu-container" id="menu-container">
+    <!-- Aquí se cargan los productos dinámicamente -->
+  </div>
+  <div class="nav-buttons">
+    <button onclick="window.location.href='carrito.html'">Ir al Carrito</button>
+    <button onclick="alert('Mesero llamado!')">Llamar al Mesero</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
